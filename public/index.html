@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Larmlabbet – ljus, ljud och rörelse | Skolappar</title>
+<meta name="description" content="Bygg enkla kretsar med batteri, lampa, summer, motor och sensorer. Teknik åk 4–6, Lgr22.">
+<meta name="theme-color" content="#33525F">
+<meta name="skolappar:kotten" content="top-left">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</head>
+<body>
+<main id="app">
+
+  <section id="startskarm">
+    <div id="startkotte"></div>
+    <h1>Larmlabbet</h1>
+    <p class="ingress">Ström, lampor, larm och sensorer. Välj en del och sätt den på plats i kretsen så att det lyser, låter eller rör sig.</p>
+    <button id="spela" type="button">Spela</button>
+    <p class="larare">Teknik åk 4–6. Tränar Lgr22: ”Tekniska lösningar som utnyttjar elkomponenter och enkel elektronik för att åstadkomma ljud, ljus eller rörelse, till exempel larm och belysning. Begrepp som används i samband med detta.”</p>
+  </section>
+
+  <header id="hud" hidden>
+    <button id="nivaKnapp" type="button" aria-label="Byt nivå">Nivå 1</button>
+    <div id="prickar" aria-hidden="true"></div>
+    <div class="stjarn"><span aria-hidden="true">★</span><span id="stjarnText">0</span></div>
+    <button id="ljud" type="button" aria-label="Stäng av ljudet" aria-pressed="true">🔊</button>
+  </header>
+
+  <section id="spel" hidden>
+    <div id="fraga">
+      <p id="fragText"></p>
+      <div id="kort"></div>
+    </div>
+    <div id="bricka" role="group" aria-label="Delar att välja"></div>
+    <p id="svarText" role="status" aria-live="polite"></p>
+  </section>
+
+  <div id="ruta" hidden>
+    <div id="rutaKotte"></div>
+    <p id="rutaText"></p>
+    <p id="rutaSiffra"></p>
+    <button id="rutaKnapp" type="button">▶</button>
+  </div>
+
+</main>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
