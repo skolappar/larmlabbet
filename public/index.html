@@ -7,7 +7,7 @@
 <meta name="description" content="Bygg enkla kretsar med batteri, lampa, summer, motor och sensorer. Teknik åk 4–6, Lgr22.">
 <meta name="theme-color" content="#33525F">
 <meta name="skolappar:kotten" content="top-left">
-<meta name="skolappar:version" content="1">
+<meta name="skolappar:version" content="2">
 <meta name="skolappar:updated" content="2026-12-07">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -31,7 +31,7 @@
       <p><strong>Så fungerar det:</strong> eleven trycker på en del i lådan och sedan på den tomma platsen i kretsen. Rätt del sluter kretsen och lampan lyser, summern ringer eller motorn snurrar. Fel svar ger en ledtråd och en ny chans; inget låses och inga stjärnor dras in. Frågan läses också upp.</p>
       <p><strong>Källor:</strong> kunskapskravet är hämtat ordagrant från Skolverket (Syllabus API, hämtat 2026-12-06). Komponenternas funktion är beskriven enligt gängse ellära för grundskolan.</p>
       <p><strong>Röst:</strong> förinspelade ljudfiler med rösten omni (Shipholm). Ingen talsyntes används.</p>
-      <p><strong>Version 1 · uppdaterad 2026-12-07.</strong> Gratis, utan konto, utan reklam och utan länkar ut.</p>
+      <p><strong>Version 2 · uppdaterad 2026-12-10.</strong> Gratis, utan konto, utan reklam och utan länkar ut.</p>
     </details>
   </section>
 
@@ -49,6 +49,8 @@
     </div>
     <div id="bricka" role="group" aria-label="Delar att välja"></div>
     <p id="svarText" role="status" aria-live="polite"></p>
+
+    <div class="nastarad" id="nastarad" hidden><button class="play" id="nasta" type="button">Nästa</button></div>
   </section>
 
   <div id="ruta" hidden>

@@ -217,6 +217,7 @@ function startaBild(tyst) {
   $('#fragText').textContent = u.q;
   $('#svarText').textContent = '';
   $('#svarText').className = '';
+  $('#nastarad').hidden = true;
   byggScen();
   byggBricka();
   visaPrickar();
@@ -290,7 +291,13 @@ function lyckas(b) {
   tala(u.bra);
   skicka('round_done', Math.round(((S.niva * 5 + S.i + 1) / D.ANTAL) * 100));
   visaPrickar();
-  setTimeout(function () { if (S.klar) stegaVidare(); }, 2800);
+  visaNasta();
+}
+
+/* Nästa: rösten får läsa klart förklaringen tills eleven trycker. Ingen klocka går vidare. */
+function visaNasta() {
+  $('#nastarad').hidden = false;
+  $('#nasta').scrollIntoView({ block: 'nearest' });
 }
 
 function stegaVidare() {
@@ -322,6 +329,11 @@ function starta() {
 function init() {
   $('#startkotte').innerHTML = kotten('glad');
   $('#spela').addEventListener('click', starta);
+  $('#nasta').addEventListener('click', function () {
+    if (!S.klar || $('#nastarad').hidden) return;
+    $('#nastarad').hidden = true;
+    stegaVidare();
+  });
   $('#ljud').addEventListener('click', function () {
     S.ljud = !S.ljud;
     this.textContent = S.ljud ? '🔊' : '🔇';

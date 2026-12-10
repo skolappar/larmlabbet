@@ -130,6 +130,8 @@ h1{font-size:clamp(28px,5vw,40px); margin:0; letter-spacing:.5px}
   font-size:clamp(15px,2vw,19px); line-height:1.3; text-align:center; color:#3B3A36;
 }
 #svarText.ratt{color:var(--grön); font-weight:700}
+.nastarad{flex:0 0 auto;display:flex;justify-content:center;margin:0}
+#nasta{min-height:56px; min-width:180px; padding:10px 36px; font-size:22px; font-weight:700; color:#fff; background:var(--accent); border:0; border-radius:18px; cursor:pointer; box-shadow:0 4px 0 #223A44}
 
 /* slutruta */
 #ruta{
