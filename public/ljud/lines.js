@@ -23,8 +23,6 @@ window.__ROST = {
  "Nivå 2. Larm och sensorer. En sensor känner av något i omgivningen. Välj den sensor som passar larmet.": "3a6558d4e1",
  "Inte riktigt. Tänk på vad larmet ska känna av, och välj den sensor som gör just det.": "5d8b849e80",
  "Larmet ska larma när ytterdörren öppnas. Vilken del ska sitta vid dörren?": "f1284b4b6a",
- "Rätt! Magnetbrytaren hålls sluten av magneten. Öppnas dörren bryts kretsen och larmet går.": "36ffc921a6",
- "Det är magnetbrytaren. Magneten håller den sluten, och när dörren öppnas går larmet.": "19be9f01f6",
  "Butiken vill larma när någon kliver in genom dörren. Vilken del lägger man under mattan?": "ac42dfa877",
  "Rätt! Tryckplattan sluter kretsen när någon trampar på den.": "2e2870db8f",
  "Det är tryckplattan. Den sluter kretsen när någon trampar på den.": "26ea188f5a",
@@ -53,5 +51,7 @@ window.__ROST = {
  "Det är summersignalen. Sensorn känner av, och summersignalen gör ljudet.": "105a563840",
  "En krets behöver strömkälla, ledningar och något som använder strömmen. Vilken del är strömkällan?": "a7c3dcd7c4",
  "Rätt! Batteriet är strömkällan. Ledningarna leder strömmen och lampan använder den.": "b6c0883439",
- "Det är batteriet. Det är kretsens strömkälla.": "67ca3bcb71"
+ "Det är batteriet. Det är kretsens strömkälla.": "67ca3bcb71",
+ "Rätt! Magnetbrytaren känner av magneten i dörren. Öppnas dörren slår brytaren om, kretsen sluts och larmet går.": "b4f5817bc9",
+ "Det är magnetbrytaren. Den känner av magneten i dörren, och när dörren öppnas sluts kretsen och larmet går.": "e3f32d719c"
 };

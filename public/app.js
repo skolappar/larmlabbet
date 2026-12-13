@@ -112,7 +112,7 @@ function scenSVG(u, klar) {
     g += `<path d="M500 200 V 250 H 90 V 200" stroke="#33525F" stroke-width="5" fill="none"/>`;
     g += `<g id="mal" class="${klar ? 'igang' : 'vilar'}" transform="translate(0,0)">`;
     g += `<rect x="430" y="100" width="130" height="100" rx="12" fill="#FFFFFF" stroke="#BFD2DB" stroke-width="3"/>`;
-    g += `<g transform="translate(463,118) scale(1.05)">${ikon(s.mal)}</g>`;
+    g += `<g transform="translate(463,118) scale(1.05)">${ikon(s.mal).replace('<svg ', '<svg width="64" height="64" ')}</g>`;
     g += `</g>`;
   } else {
     g += `<path d="M${slotX + 112} 200 V 250 H 90 V 200" stroke="#33525F" stroke-width="5" fill="none"/>`;

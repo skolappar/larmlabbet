@@ -149,7 +149,12 @@ h1{font-size:clamp(28px,5vw,40px); margin:0; letter-spacing:.5px}
 }
 
 @media (max-width:520px){
-  #hud{padding-left:calc(84px + env(safe-area-inset-left)); gap:6px}
+  #hud{padding-left:calc(84px + env(safe-area-inset-left)); padding-right:8px; gap:6px}
+  #nivaKnapp{flex:1 1 auto; min-width:0; max-width:none; white-space:normal; line-height:1.15; font-size:13px; padding:3px 8px}
+  #prickar{flex:0 1 54px; gap:4px}
+  #prickar i{width:10px;height:10px}
+  .stjarn{flex:0 0 auto}
+  #ljud{flex:0 0 44px; width:44px; height:44px}
   #spel{padding-left:10px; padding-right:10px}
   #fragText{font-size:17px}
   .del{min-height:74px; font-size:12px; padding:6px 4px}
